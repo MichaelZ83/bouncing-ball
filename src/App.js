@@ -6,6 +6,7 @@ export default function App() {
       <div className='floor'></div>
       <div className='cube'></div>
       <div className='ball'></div>
+      <div className='triangle'></div>
     </div>
   );
 }
